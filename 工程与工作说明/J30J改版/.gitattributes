@@ -1,0 +1,9 @@
+*.epro2 binary
+*.epcb2 binary
+*.zip binary
+*.png binary
+*.csv text eol=crlf
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+.gitattributes text eol=lf
